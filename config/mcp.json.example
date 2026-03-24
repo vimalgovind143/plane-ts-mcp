@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "plane": {
+      "command": "node",
+      "args": ["/a0/usr/workdir/plane-mcp/dist/index.js"],
+      "env": {
+        "PLANE_BASE_URL": "https://api.plane.so",
+        "PLANE_API_KEY": "your-personal-access-token-here",
+        "PLANE_WORKSPACE": "your-workspace-slug",
+        "LOG_LEVEL": "info",
+        "REQUEST_TIMEOUT": "30000",
+        "MAX_RETRIES": "3"
+      }
+    }
+  }
+}
